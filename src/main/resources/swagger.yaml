@@ -1,0 +1,39 @@
+openapi: 3.0.1
+
+info:
+  title: employee-service
+  version: 1.0.0
+
+components:
+
+  schemas:
+
+    Employee:
+      type: object
+
+      properties:
+
+        id:
+          type: integer
+          format: int64
+
+        name:
+          type: string
+
+        email:
+          type: string
+
+    Department:
+      type: object
+
+      properties:
+
+        id:
+          type: integer
+          format: int64
+
+        departmentName:
+          type: string
+
+        location:
+          type: string
